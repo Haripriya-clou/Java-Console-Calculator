@@ -35,6 +35,11 @@ public class Calculator {
         return a % b;
     }
 
+    //Square
+    public static double square(double a){
+        return a*a;
+    }
+
     public static void main(String[] args) {
 
         Scanner sc = new Scanner(System.in);
