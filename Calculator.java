@@ -54,18 +54,22 @@ public class Calculator {
             System.out.println("3. Multiplication");
             System.out.println("4. Division");
             System.out.println("5. Modulus");
-            System.out.println("6. Exit");
+            System.out.println("6. Square");
+            System.out.println("7. Exit");
             System.out.print("Enter your choice: ");
 
             choice = sc.nextInt();
 
-            if (choice >= 1 && choice <= 5) {
+            if (choice >= 1 && choice <= 6) {
 
                 System.out.print("Enter first number: ");
                 double num1 = sc.nextDouble();
 
-                System.out.print("Enter second number: ");
-                double num2 = sc.nextDouble();
+                double num2=0;
+                if(choice!=6){
+                    System.out.println("Enter second number:");
+                    num2=sc.nextDouble();
+                }
 
                 switch (choice) {
 
@@ -88,15 +92,19 @@ public class Calculator {
                     case 5:
                         System.out.println("Result = " + modulus(num1, num2));
                         break;
+
+                    case 6:
+                        System.out.println("Result = " + square(num1));
+                        break;
                 }
 
-            } else if (choice == 6) {
+            } else if (choice == 7) {
                 System.out.println("Thank you for using the Calculator!");
             } else {
                 System.out.println("Invalid Choice! Please try again.");
             }
 
-        } while (choice != 6);
+        } while (choice != 7);
 
         sc.close();
     }
