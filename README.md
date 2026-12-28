@@ -8,8 +8,8 @@ Build a basic calculator using Java console I/O.
 - Subtraction
 - Multiplication
 - Division
-- Divide by zero handling
-- Menu driven program
+- Modulus
+- Square calculation
 
 ## Tools Used
 - Java
